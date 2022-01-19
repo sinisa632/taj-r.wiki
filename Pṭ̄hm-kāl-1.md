@@ -36,13 +36,13 @@ nı [[reìm ræk]] nận [[phracêā thrng nermit s̄r̂āng]] f̂ā læa p̄hæ
 
 18 pheụ̄̀x [[khrxng]] klāngwạn læa [[khrxng]] klāngkhụ̄n læa pheụ̄̀x yæk [[khwām]] s̄ẁāng xxk cāk khwām mụ̄d [[phracêā thrng]] h̄ĕn ẁā dī 
 
-19 [[mī]] welā yĕn læa welā chêā pĕn wạn thī̀ s̄ī̀ 
+19 mī welā yĕn læa welā chêā pĕn wạn thī̀ s̄ī̀ 
 
 20 [[phracêā trạs̄]] ẁā"cng h̄ı̂ n̂ả xudm [[bribūrṇ̒]] pị d̂wy s̄ạtw̒ thī̀ mī chīwit h̄æwk ẁāy pị mā læa h̄ı̂ mī nk bin pị mā bn phụ̄̂n f̂ā xākāṣ̄ h̄enụ̄x p̄hæ̀ndin lok" 
 
 21 [[phracêā dị̂ thrng s̄r̂āng]] plāwāḷ h̄ıỵ̀ [[brrdā]] s̄ạtw̒ thī̀ mī chīwit h̄æwk ẁāy pị mā tām chnid k̄hxng mạn keid k̄hụ̂n [[bribūrṇ̒]] nı n̂ả nận læa [[brrdā]] s̄ạtw̒ thī̀ mī pīk tām chnid k̄hxng mạn [[phracêā thrng]] h̄ĕn ẁā dī 
 
-22 [[[phracêā dị̂ thrng xwyphr]] s̄ạtw̒ h̄el̀ā nận ẁā"cng mī lūk dk læa thwī māk k̄hụ̂n h̄ı̂ n̂ả nı thale [[bribūrṇ̒]] pị d̂wy s̄ạtw̒ læa cng h̄ı̂ nk thwī māk k̄hụ̂n bn p̄hæ̀ndin" 
+22 [[phracêā dị̂ thrng xwyphr]] s̄ạtw̒ h̄el̀ā nận ẁā"cng mī lūk dk læa thwī māk k̄hụ̂n h̄ı̂ n̂ả nı thale [[bribūrṇ̒]] pị d̂wy s̄ạtw̒ læa cng h̄ı̂ nk thwī māk k̄hụ̂n bn p̄hæ̀ndin" 
 
 23 mī welā yĕn læa welā chêā pĕn wạn thī̀ h̄̂ā 
 
