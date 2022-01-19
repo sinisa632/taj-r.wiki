@@ -20,7 +20,7 @@ nı [[reìm ræk]] nận [[phracêā thrng nermit s̄r̂āng]] f̂ā læa p̄hæ
 
 10 [[phracêā thrng reīyk]] thī̀ h̄æ̂ng ẁā p̄hæ̀ndin læa thī̀ n̂ả [[rwbrwm]] k̄hêā xyū̀ h̄æ̀ng deīywkạn ẁā thale phracêā thrng h̄ĕn ẁā dī 
 
-11 [[phracêā trạs̄]] ẁā"cng h̄ı̂ p̄hæ̀ndin keid t̂n h̄ỵ̂ā t̂n p̄hạk thī̀ [[mī mel̆d]] læa [[t̂nmị̂]] thī̀ xxk p̄hl thī̀ [[mī mel̆d]] nı p̄hl [[tām]] chnid k̄hxng mạn bn p̄hæ̀ndin" k̆ pĕn dạngnận 
+11 [[phracêā trạs̄]] ẁā"cng h̄ı̂ p̄hæ̀ndin keid t̂n h̄ỵ̂ā t̂n p̄hạk thī̀ mī mel̆d læa t̂nmị̂ thī̀ xxk p̄hl thī̀ mī mel̆d nı p̄hl tām chnid k̄hxng mạn bn p̄hæ̀ndin" k̆ pĕn dạngnận 
 
 12 p̄hæ̀ndin k̆ keid t̂n h̄ỵ̂ā t̂n p̄hạk thī̀ mī mel̆d tām chnid k̄hxng mạn læa t̂nmị̂ thī̀ xxk p̄hl thī̀ mī mel̆d nı p̄hl tām chnid k̄hxng mạn [[phracêā thrng]] h̄ĕn ẁā dī 
 
