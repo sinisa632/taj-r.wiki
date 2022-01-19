@@ -1,6 +1,6 @@
 [Bth 1](https://github.com/sinisa632/taj-m/wiki/%E0%B8%9B%E0%B8%90%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A5-%E0%B8%9A%E0%B8%97-1) 
 
-nı [[reìm ræk]] nận phracêā thrng [[nermit s̄r̂āng]] f̂ā læa p̄hæ̀ndin lok 
+nı [[reìm ræk]] nận [[phracêā thrng nermit s̄r̂āng]] f̂ā læa p̄hæ̀ndin lok 
 
 2 p̄hæ̀ndin lok nận k̆ [[prāṣ̄cāk rūpr̀āng]] læa ẁāng pel̀ā xyū̀ khwām mụ̄d xyū̀ h̄enụ̄x p̄hiwn̂ả læa [[phra]] wiỵỵāṇ k̄hxng [[phracêā]] pk xyū̀ h̄enụ̄x p̄hiwn̂ả nận 
 
