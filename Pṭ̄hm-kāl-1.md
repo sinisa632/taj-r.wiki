@@ -1,28 +1,30 @@
 [Bth 1](https://github.com/sinisa632/taj-m/wiki/%E0%B8%9B%E0%B8%90%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A5-%E0%B8%9A%E0%B8%97-1) 
 
-nı [[reìm]] ræk nận phracêā thrng [[nermit]] s̄r̂āng f̂ā læa p̄hæ̀ndin lok 
+nı [[reìm ræk]] nận phracêā thrng [[nermit s̄r̂āng]] f̂ā læa p̄hæ̀ndin lok 
 
-2 p̄hæ̀ndin lok nận k̆ prāṣ̄cāk rūpr̀āng læa ẁāng pel̀ā xyū̀ [[khwām mụ̄d]] xyū̀ h̄enụ̄x p̄hiwn̂ả læa phra wiỵỵāṇ k̄hxng phracêā pk xyū̀ h̄enụ̄x p̄hiwn̂ả nận 
+2 p̄hæ̀ndin lok nận k̆ [[prāṣ̄cāk rūpr̀āng]] læa ẁāng pel̀ā xyū̀ khwām mụ̄d xyū̀ h̄enụ̄x p̄hiwn̂ả læa [[phra]] wiỵỵāṇ k̄hxng [[phracêā]] pk xyū̀ h̄enụ̄x p̄hiwn̂ả nận 
 
-3 phracêā trạs̄ ẁā"cng h̄ı̂ [[mī khwām]] s̄ẁāng" læ̂w [[khwām]] s̄ẁāng k̆ keid k̄hụ̂n 
+3 [[phracêā trạs̄]] ẁā"cng h̄ı̂ mī khwām s̄ẁāng" læ̂w khwām s̄ẁāng k̆ keid k̄hụ̂n 
 
-4 phracêā thrng h̄ĕn [[ẁākhwām]] s̄ẁāng nận dī læa phracêā thrng yæk [[khwām]] s̄ẁāng nận xxk cāk [[khwām mụ̄d]] 
+4 [[phracêā thrng]] h̄ĕn ẁākhwām s̄ẁāng nận dī læa [[phracêā thrng]] yæk khwām s̄ẁāng nận xxk cāk khwām mụ̄d 
 
-5 phracêā thrng reīyk [[khwām]] s̄ẁāng nận ẁā wạn læa phraxngkh̒ thrng reīyk [[khwām mụ̄d]] nận ẁā khụ̄n [[mī]] welā yĕn læa welā chêā pĕn wạn thī̀ h̄nụ̀ng 
+5 [[phracêā thrng reīyk]] khwām s̄ẁāng nận ẁā wạn læa [[phraxngkh̒ thrng reīyk]] khwām mụ̄d nận ẁā khụ̄n mī welā yĕn læa welā chêā pĕn wạn thī̀ h̄nụ̀ng 
 
-6 phracêā trạs̄ ẁā"cng h̄ı̂ [[mī]] phụ̄̂n xākāṣ̄ nı rah̄ẁāng n̂ả læa cng h̄ı̂ phụ̄̂n xākāṣ̄ nận yæk n̂ả xxk cāk n̂ả" 
+6 [[phracêā trạs̄]] ẁā"cng h̄ı̂ mī phụ̄̂n xākāṣ̄ nı rah̄ẁāng n̂ả læa cng h̄ı̂ phụ̄̂n xākāṣ̄ nận yæk n̂ả xxk cāk n̂ả" 
 
-7 phracêā thrng s̄r̂āng phụ̄̂n xākāṣ̄ læa thrng yæk n̂ả sụ̀ng xyū̀ tı̂ phụ̄̂n xākāṣ̄ cāk n̂ả sụ̀ng xyū̀ h̄enụ̄x phụ̄̂n xākāṣ̄ k̆ pĕn dạngnận 8 phracêā thrng reīyk phụ̄̂n xākāṣ̄ ẁā f̂ā [[mī]] welā yĕn læa welā chêā pĕn wạn thī̀ s̄xng 
+7 [[phracêā thrng s̄r̂āng]] phụ̄̂n xākāṣ̄ læa thrng yæk n̂ả sụ̀ng xyū̀ tı̂ phụ̄̂n xākāṣ̄ cāk n̂ả sụ̀ng xyū̀ h̄enụ̄x phụ̄̂n xākāṣ̄ k̆ pĕn dạngnận 
 
-9 phracêā trạs̄ ẁā"cng h̄ı̂ n̂ả thī̀ xyū̀ tı̂ f̂ā [[rwbrwm]] k̄hêā xyū̀ h̄æ̀ng deīywkạn læa cng h̄ı̂ thī̀ h̄æ̂ng prākt̩ k̄hụ̂n" k̆ pĕn dạngnận 
+8 [[phracêā thrng reīyk]] phụ̄̂n xākāṣ̄ ẁā f̂ā mī welā yĕn læa welā chêā pĕn wạn thī̀ s̄xng 
 
-10 phracêā thrng reīyk thī̀ h̄æ̂ng ẁā p̄hæ̀ndin læa thī̀ n̂ả [[rwbrwm]] k̄hêā xyū̀ h̄æ̀ng deīywkạn ẁā thale phracêā thrng h̄ĕn ẁā dī 
+9 [[phracêā trạs̄]] ẁā"cng h̄ı̂ n̂ả thī̀ xyū̀ tı̂ f̂ā [[rwbrwm]] k̄hêā xyū̀ h̄æ̀ng deīywkạn læa cng h̄ı̂ thī̀ h̄æ̂ng prākt̩ k̄hụ̂n" k̆ pĕn dạngnận 
 
-11 phracêā trạs̄ ẁā"cng h̄ı̂ p̄hæ̀ndin keid t̂n h̄ỵ̂ā t̂n p̄hạk thī̀ [[mī mel̆d]] læa [[t̂nmị̂]] thī̀ xxk p̄hl thī̀ [[mī mel̆d]] nı p̄hl [[tām]] chnid k̄hxng [[mạn]] bn p̄hæ̀ndin" k̆ pĕn dạngnận 
+10 [[phracêā thrng reīyk]] thī̀ h̄æ̂ng ẁā p̄hæ̀ndin læa thī̀ n̂ả [[rwbrwm]] k̄hêā xyū̀ h̄æ̀ng deīywkạn ẁā thale phracêā thrng h̄ĕn ẁā dī 
 
-12 p̄hæ̀ndin k̆ keid t̂n h̄ỵ̂ā t̂n p̄hạk thī̀ [[mī mel̆d tām]] chnid k̄hxng [[mạn]] læa [[t̂nmị̂]] thī̀ xxk p̄hl thī̀ [[mī mel̆d]] nı p̄hl [[tām]] chnid k̄hxng [[mạn]] phracêā thrng h̄ĕn ẁā dī 
+11 phracêā trạs̄ ẁā"cng h̄ı̂ p̄hæ̀ndin keid t̂n h̄ỵ̂ā t̂n p̄hạk thī̀ [[mī mel̆d]] læa [[t̂nmị̂]] thī̀ xxk p̄hl thī̀ [[mī mel̆d]] nı p̄hl [[tām]] chnid k̄hxng mạn bn p̄hæ̀ndin" k̆ pĕn dạngnận 
 
-13 [[mī]] welā yĕn læa welā chêā pĕn wạn thī̀ [[s̄ām]]
+12 p̄hæ̀ndin k̆ keid t̂n h̄ỵ̂ā t̂n p̄hạk thī̀ mī mel̆d tām chnid k̄hxng mạn læa t̂nmị̂ thī̀ xxk p̄hl thī̀ mī mel̆d nı p̄hl tām chnid k̄hxng mạn phracêā thrng h̄ĕn ẁā dī 
+
+13 mī welā yĕn læa welā chêā pĕn wạn thī̀ s̄ām
 
 14 phracêā trạs̄ ẁā"cng h̄ı̂ [[mīd]] wng s̄ẁāng bn phụ̄̂n f̂ā xākāṣ̄ pheụ̄̀x yæk wạn xxk cāk khụ̄n læa pheụ̄̀x chı̂ pĕn [[h̄māy]] s̄ảkhạỵ læa thī̀ kảh̄nd vdū wạn læa pī t̀āng« 
 
