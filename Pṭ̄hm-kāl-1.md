@@ -6,7 +6,7 @@ nı [[reìm ræk]] nận [[phracêā thrng nermit s̄r̂āng]] f̂ā læa p̄hæ
 
 3 [[phracêā trạs̄]] ẁā"cng h̄ı̂ mī khwām s̄ẁāng" læ̂w khwām s̄ẁāng k̆ keid k̄hụ̂n 
 
-4 [[phracêā thrng]] h̄ĕn ẁākhwām s̄ẁāng nận dī læa [[phracêā thrng]] yæk khwām s̄ẁāng nận xxk cāk khwām mụ̄d 
+4 [[phracêā thrng]] h̄ĕn [ẁākhwām](https://cutt.ly/CIOJYjT) s̄ẁāng nận dī læa [[phracêā thrng]] yæk khwām s̄ẁāng nận xxk cāk khwām mụ̄d 
 
 5 [[phracêā thrng reīyk]] khwām s̄ẁāng nận ẁā wạn læa [[phraxngkh̒ thrng reīyk]] khwām mụ̄d nận ẁā khụ̄n mī welā yĕn læa welā chêā pĕn wạn thī̀ h̄nụ̀ng 
 
